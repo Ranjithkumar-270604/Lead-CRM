@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lead CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Lead Management</h1>
+
+
+<div class="form">
+  <input type="text" id="leadName" placeholder="Lead Name" required>
+  <input type="text" id="businessName" placeholder="Business Name" required>
+
+  <select id="service">
+    <option>Meta Ads</option>
+    <option>Google Ads</option>
+    <option>SEO</option>
+  </select>
+
+  <input type="text" id="city" placeholder="City">
+  <input type="number" id="budget" placeholder="Budget">
+  <input type="text" id="owner" placeholder="Owner">
+
+  <button onclick="addLead()">Add Lead</button>
+</div>
+
+
+<div class="filter">
+  <select id="stageFilter" onchange="renderLeads()">
+    <option value="All">All</option>
+    <option>New</option>
+    <option>Contacted</option>
+    <option>Proposal Sent</option>
+    <option>Negotiation</option>
+    <option>Closed Won</option>
+    <option>Closed Lost</option>
+  </select>
+
+  <input 
+  type="text" 
+  id="searchInput" 
+  placeholder="🔍 Search by Lead or Business Name..." 
+  onkeyup="renderLeads()" 
+  style="margin-top:15px; padding:8px; width:250px;">
+</div>
+
+
+
+
+
+<div id="summary"></div>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Lead</th>
+      <th>Business</th>
+      <th>Service</th>
+      <th>City</th>
+      <th>Budget</th>
+      <th>Stage</th>
+      <th>Owner</th>
+      <th>Updated</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="leadTable"></tbody>
+</table>
+
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h3>Edit Lead</h3>
+    <textarea id="notes" placeholder="Enter notes..."></textarea>
+    <input type="date" id="followUp">
+    <button onclick="saveNotes()">Save</button>
+    <button onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

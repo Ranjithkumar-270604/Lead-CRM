@@ -1,0 +1,149 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+}
+
+.form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  justify-content: center;
+}
+
+.form input, .form select {
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  min-width: 150px;
+  transition: 0.2s;
+}
+
+.form input:focus, .form select:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #467ee5;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #0223fb;
+}
+
+
+.filter {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.filter select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+.filter input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+
+#summary {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 600;
+  color: #334155;
+}
+
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th {
+  background: #467ee5;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+
+tr:hover {
+  background: #f8fafc;
+}
+
+
+td select {
+  border-radius: 6px;
+  padding: 4px;
+}
+
+
+td b {
+  color: #1e293b;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  border-radius: 12px;
+  margin: 120px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.modal textarea, .modal input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+
+.New { 
+    color: #3b82f6; 
+    font-weight: bold; 
+}
